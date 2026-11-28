@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0f2e2a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>شجرة العائلة – FAMILY TREE 3D</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="view"></div>
+  <header id="top">
+    <button id="menuBtn" aria-label="القائمة">☰</button>
+    <h1 id="famTitle">🌳 شجرة العائلة</h1>
+    <button id="searchBtn" aria-label="بحث">🔍</button>
+  </header>
+  <div id="legend"></div>
+  <div id="empty" class="hidden">
+    <div class="box">
+      <div class="big">🌳</div>
+      <h2>شجرة عائلتك تبدأ من هنا</h2>
+      <p>أضف أقدم جد تعرفه، ثم أبناءه وأحفاده، وستنمو الشجرة أمامك بالأبعاد الثلاثة.</p>
+      <button class="primary" id="emptyAdd">➕ إضافة أول جد</button>
+      <button id="emptyDemo">🌱 جرّب شجرة مثال</button>
+    </div>
+  </div>
+  <div id="nowebgl" class="hidden">المتصفح لا يدعم WebGL، لن تظهر الشجرة ثلاثية الأبعاد. يمكنك استعمال القوائم.</div>
+  <nav id="nav">
+    <button data-nav="tree" class="on"><span>🌳</span>الشجرة</button>
+    <button data-nav="add"><span>➕</span>إضافة</button>
+    <button data-nav="members"><span>👥</span>الأفراد</button>
+    <button data-nav="archive"><span>🖼</span>الأرشيف</button>
+    <button data-nav="search"><span>🔍</span>بحث</button>
+  </nav>
+  <section id="panel" class="panel">
+    <div class="ph"><h2 id="pt"></h2><button id="pc" aria-label="إغلاق">✕</button></div>
+    <div id="pb"></div>
+  </section>
+  <div id="toast"></div>
+</div>
+<div id="printArea"></div>
+<script src="app.js"></script>
+</body>
+</html>
